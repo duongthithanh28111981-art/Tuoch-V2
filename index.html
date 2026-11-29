@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e60000">
+<title>TOUCH V2</title><style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #ffffff;
+    color: #222222;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+header {
+    background: #e60000;
+    color: white;
+    padding: 25px;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.container {
+    padding: 35px 20px;
+}
+
+.logo {
+    font-size: 55px;
+    font-weight: bold;
+    color: #e60000;
+    margin-top: 35px;
+}
+
+.status {
+    margin: 35px 0;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+button {
+    width: 100%;
+    max-width: 330px;
+    padding: 20px;
+    background: #e60000;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+button:active {
+    background: #b00000;
+}
+
+.description {
+    margin-top: 40px;
+    font-size: 14px;
+    line-height: 2;
+    color: #555;
+}
+
+footer {
+    margin-top: 65px;
+    color: #e60000;
+    font-weight: bold;
+}
+</style></head><body><header>TOUCH V2</header><div class="container"><div class="logo">TOUCH V2</div>
+
+<div class="status" id="status">
+    TRẠNG THÁI: TẮT
+</div>
+
+<button id="toggle" onclick="toggleBoost()">
+    BẬT TỐI ƯU CẢM ỨNG
+</button>
+
+<div class="description">
+    TOUCH V2<br>
+    Hỗ trợ kiểm tra cảm ứng<br>
+    Không cần Root<br>
+    Không cần Shizuku
+</div>
+
+<footer>TOUCH V2 © 2026</footer>
+
+</div><script>
+let enabled = false;
+
+function toggleBoost() {
+    enabled = !enabled;
+
+    document.getElementById("status").innerText =
+        enabled ? "TRẠNG THÁI: ĐÃ BẬT" : "TRẠNG THÁI: TẮT";
+
+    document.getElementById("toggle").innerText =
+        enabled ? "TẮT TỐI ƯU CẢM ỨNG" : "BẬT TỐI ƯU CẢM ỨNG";
+}
+</script></body>
+  </html>
