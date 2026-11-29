@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TUOCH V2</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background: white;
+    color: #222;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #e60000;
+    margin-top: 55px;
+}
+
+p {
+    color: #666;
+}
+
+button {
+    width: 100%;
+    max-width: 300px;
+    padding: 18px;
+    margin-top: 35px;
+    border: none;
+    border-radius: 12px;
+    background: #e60000;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#status {
+    margin-top: 25px;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1>TUOCH V2</h1>
+<p>Ứng dụng hỗ trợ cảm ứng</p>
+
+<button onclick="toggleBoost()" id="btn">
+BẬT TỐI ƯU
+</button>
+
+<div id="status">TRẠNG THÁI: ĐANG TẮT</div>
+
+<script>
+let enabled = false;
+
+function toggleBoost() {
+    enabled = !enabled;
+
+    document.getElementById("btn").innerText =
+        enabled ? "TẮT TỐI ƯU" : "BẬT TỐI ƯU";
+
+    document.getElementById("status").innerText =
+        enabled ? "TRẠNG THÁI: ĐANG BẬT" : "TRẠNG THÁI: ĐANG TẮT";
+}
+</script>
+
+</body>
+  </html>
