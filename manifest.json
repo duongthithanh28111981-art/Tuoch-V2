@@ -1,0 +1,9 @@
+{
+  "name": "Tuoch V2",
+  "short_name": "Tuoch V2",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e60000",
+  "description": "Tuoch V2 Touch App"
+}
